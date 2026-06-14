@@ -1,0 +1,4 @@
+id,temperature,spo2,cough,dyspnea,chest_pain
+PT-1042,38.8,91,True,True,False
+PT-1043,37.9,97,False,False,False
+PT-1044,36.6,98,False,False,True
